@@ -6,30 +6,33 @@ Student local services platform for Kano, Dutse & Bauchi.
 Email: alamienn02@yahoo.com  
 Phone: 09036842183
 
-## Features
+## Latest features (Dec 2026)
 
-- Attractive marketing homepage (works before login)
-- Search workers & rooms by category / keyword
-- Worker profiles with Call + WhatsApp buttons
-- Student & Worker registration (university field for students)
-- Student dashboard (history, messages, quick actions)
-- Worker dashboard (details, services, messages, report)
-- Edit profile (workers can add more services)
-- In-app messages (demo)
-- Report a person
-- Footer with company contacts on all pages
+- Back button on all pages
+- University maps to correct state/area (e.g. FUHSA Azare = Bauchi)
+- Other university: type name + state
+- New users: empty activity and messages
+- Messages: in-app reply + WhatsApp; show phone/email
+- Report: name, phone, email; worker/customer/suggestion; history
+- Search prioritises user location
+- Dashboard sidebar menu
+- Worker categories: Landlords, Agents, Multipurpose
+- Workers can add rooms/houses and see customer contacts
+- Homepage suggestion box
 
-## How to run
+## Run
 
 ```bash
 npm install
 npm run dev
 ```
 
-Then open the URL shown (usually http://localhost:5173)
+If npm fails on Windows with cmd.exe error:
 
-## Tech
+```powershell
+$env:ComSpec = "C:\\Windows\\SysWOW64\\cmd.exe"
+npm install --ignore-scripts
+npx vite
+```
 
-- React + Vite
-- React Router
-- Pure CSS (teal + cream + coral theme)
+Then open http://localhost:5173
