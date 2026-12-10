@@ -158,10 +158,68 @@ img { max-width: 100%; display: block; }
 .message-row { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-bottom: 1px solid rgba(0,0,0,0.05); }
 .message-row:last-child { border-bottom: none; }
 
+.back-btn {
+  font-weight: 600;
+  color: var(--teal);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+.back-btn:hover {
+  background: rgba(15, 118, 110, 0.1);
+}
+
+.dash-layout {
+  display: flex;
+  min-height: 60vh;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 24px 16px;
+  border-right: 1px solid rgba(15, 118, 110, 0.08);
+  background: white;
+}
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sidebar-nav a {
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+.sidebar-nav a:hover {
+  background: rgba(15, 118, 110, 0.1);
+  color: var(--teal);
+}
+.dash-main {
+  flex: 1;
+  min-width: 0;
+}
+
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; gap: 36px; }
   .dual-grid { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 800px) {
+  .sidebar {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 64px;
+    bottom: 0;
+    z-index: 40;
+    box-shadow: var(--shadow);
+  }
+  .sidebar.open {
+    display: block;
+  }
 }
 @media (max-width: 600px) {
   .nav-actions .btn-ghost { display: none; }
